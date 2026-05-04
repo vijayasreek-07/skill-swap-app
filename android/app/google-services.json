@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "56570106988",
+    "project_id": "skill-swap-26bd8",
+    "storage_bucket": "skill-swap-26bd8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:56570106988:android:06a7ea042661cdbbbbb449",
+        "android_client_info": {
+          "package_name": "com.example.skillswap"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "56570106988-ssejrirma6vcm982b5kim0nnm2t4v43a.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTxKDlHZllagB_SznfnKbc2GGo51xinb4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "56570106988-ssejrirma6vcm982b5kim0nnm2t4v43a.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "56570106988-dm1q579be5oliirt5rv0ah3bhb30emma.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.skillswap"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
